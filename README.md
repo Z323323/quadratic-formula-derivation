@@ -44,7 +44,7 @@ The left-hand side is now exactly $(x + k)^{2}$ with $k = \frac{b}{2a}$:
 \left(x + \frac{b}{2a}\right)^{2} = -\frac{c}{a} + \frac{b^{2}}{4a^{2}}
 ```
 
-Finally, we bring the right-hand side to the common denominator $4a^{2}$, writing $-\frac{c}{a} = -\frac{4ac}{4a^{2}}$:
+Finally, we bring the right-hand side to the common denominator $4a^{2}$, writing:
 
 ```math
 \left(x + \frac{b}{2a}\right)^{2} = \frac{b^{2} - 4ac}{4a^{2}}
